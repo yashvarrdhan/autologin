@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "C2 Ladder Marker Stable",
+  "version": "7.0",
+  "description": "Fast and correct marking without lag",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://c2-ladders-juol.onrender.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
