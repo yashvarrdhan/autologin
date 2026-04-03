@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "LPU Auto Login Pro",
+  "version": "3.0",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://internet.lpu.in/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://internet.lpu.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
